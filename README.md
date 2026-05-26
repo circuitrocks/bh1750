@@ -1,4 +1,4 @@
-# BH1750 — Sample Code
+# BH1750 — ambient light sensor
 
 Sample sketch for the **[BH1750FVI Digital Light Sensor](https://circuit.rocks/products/digital-light-sensor-bh1750fvi)**, sold by [Circuitrocks](https://circuit.rocks/).
 
