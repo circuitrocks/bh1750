@@ -44,7 +44,7 @@ The sketch uses **continuous H-resolution mode** (1 lx resolution, ~120 ms per m
 
 ## Datasheet
 
-[BH1750FVI datasheet (Rohm, PDF)](https://www.mouser.com/datasheet/2/348/bh1750fvi-e-186247.pdf)
+[BH1750 datasheet & pinout (docs.circuit.rocks)](https://docs.circuit.rocks/sensors/bh1750/)
 
 ## Troubleshooting
 
